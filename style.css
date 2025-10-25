@@ -1,0 +1,167 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f6f7fb;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.container {
+  max-width: 900px;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin: auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.gray-btn {
+  background-color: #6c757d;
+}
+
+.error {
+  color: red;
+  text-align: center;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+#legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.deptBox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.colorBox {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+}
+
+#seatingArea {
+  margin-top: 20px;
+  display: grid;
+  gap: 10px;
+  justify-content: center;
+}
+
+.seat {
+  width: 90px;
+  height: 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.buttons {
+  text-align: center;
+  margin-bottom: 10px;
+}
+/* 📱 Mobile (max-width: 600px) */
+@media (max-width: 600px) {
+  body {
+    margin: 10px;
+    font-size: 14px;
+  }
+
+  h1 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  form.grid {
+    grid-template-columns: 1fr;
+  }
+
+  fieldset {
+    padding: 8px;
+  }
+
+  button {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  table.seating-grid td {
+    width: 60px;
+    height: 60px;
+    font-size: 10px;
+  }
+
+  .legend {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .container {
+    padding: 8px;
+  }
+}
+@media (max-width: 900px) {
+  form.grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  table.seating-grid td {
+    width: 75px;
+    height: 75px;
+    font-size: 11px;
+  }
+  button {
+    padding: 10px 14px;
+  }
+}
+
+@media (min-width: 901px) {
+  table.seating-grid td {
+    width: 90px;
+    height: 90px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+}

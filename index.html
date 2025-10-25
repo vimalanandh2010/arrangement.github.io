@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Exam Seating System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Smart Exam Seating System</h1>
+    <form id="inputForm">
+      <div>
+        <label>CSE:</label>
+        <input type="number" id="cse" min="0" required>
+      </div>
+      <div>
+        <label>ECE:</label>
+        <input type="number" id="ece" min="0" required>
+      </div>
+      <div>
+        <label>IT:</label>
+        <input type="number" id="it" min="0" required>
+      </div>
+      <div>
+        <label>MECH:</label>
+        <input type="number" id="mech" min="0" required>
+      </div>
+      <div>
+        <label>CIVIL:</label>
+        <input type="number" id="civil" min="0" required>
+      </div>
+      <div>
+        <label>Rows:</label>
+        <input type="number" id="rows" min="1" required>
+      </div>
+      <div>
+        <label>Columns:</label>
+        <input type="number" id="cols" min="1" required>
+      </div>
+    </form>
+
+    <div class="buttons">
+      <button id="generateBtn">Generate Seating</button>
+      <button id="shuffleBtn" type="button" class="gray-btn">Shuffle</button>
+    </div>
+
+    <div id="error" class="error"></div>
+    <div id="legend"></div>
+    <div id="seatingArea"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
